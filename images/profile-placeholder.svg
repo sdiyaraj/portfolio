@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="320" viewBox="0 0 320 320" role="img" aria-label="Profile photo placeholder">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#561238"/>
+      <stop offset="1" stop-color="#2F1851"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="320" fill="url(#g)"/>
+  <circle cx="160" cy="125" r="52" fill="#F9E6EB" opacity=".92"/>
+  <path d="M52 320c0-62 49-102 108-102s108 40 108 102z" fill="#F9E6EB" opacity=".92"/>
+  <text x="160" y="304" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#561238" font-weight="700">YOUR PHOTO HERE</text>
+</svg>
